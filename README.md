@@ -8,6 +8,7 @@
 </p>
 </p>
 <p align="left">
+  <img src="coffee-cat.png" width="29%" align="right" alt="Coffee cat">
   <img src="techstack.png" width="65%" alt="Tech Stack">
 </p>
 <p align="left">
