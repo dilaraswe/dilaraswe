@@ -2,7 +2,9 @@
   <img src="header.png" width="100%" alt="Hi, I'm Dilara!">
 </p>
 <p align="left">
-  <img src="about.png" width="60%" alt="About me">
+  <img src="about.pmg" width="65%" alt="About me">
+  <img src="pinkstar.png" width="10%" align="right" alt="Pink star">
+</p>
 </p>
 <p align="left">
   <img src="techstack.png" width="65%" alt="Tech Stack">
