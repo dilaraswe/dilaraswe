@@ -13,6 +13,6 @@
 <p align="left">
   <img src="currently.png" width="70%" alt="Currently - My learning goals">
 </p>
-## Projects
-
-Coming soon ♡
+<p align="left">
+  <img src="projects.png" width="30%" alt="Projects">
+</p>
