@@ -25,3 +25,8 @@
     <img src="airline-card.png" width="47%" alt="Airline Reservation System">
   </a>
 </p>
+<p align="center">
+  <code>More projects coming soon...</code>
+  &nbsp;&nbsp;
+  <img src="coding-cat.png" width="18%" align="middle" alt="Coding cat">
+</p>
