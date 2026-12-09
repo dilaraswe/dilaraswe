@@ -9,12 +9,9 @@ building and exploring the areas that excite me the most.
   <img src="techstack.png" width="65%" alt="Tech Stack">
 </p>
 
-## Currently...
-
-- [x] Getting started with GitHub
-- [ ] Improving my C++ & data structures skills
-- [ ] Working on personal projects
-- [ ] Exploring AI & application development
+<p align="left">
+  <img src="currently.png" width="70%" alt="Currently - My learning goals">
+</p>
 
 ## Projects
 
