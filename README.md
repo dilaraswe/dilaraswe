@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Dilara! ♡
 
-<!--
-**dilaraswe/dilaraswe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering Student
 
-Here are some ideas to get you started:
+I'm a second-year software engineering student who loves
+turning ideas into real projects. Currently learning,
+building and exploring the areas that excite me the most.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+- C++
+- Git & GitHub
+- Visual Studio
+
+## Currently...
+
+- [x] Getting started with GitHub
+- [ ] Improving my C++ & data structures skills
+- [ ] Working on personal projects
+- [ ] Exploring AI & application development
+
+## Projects
+
+Coming soon ♡
