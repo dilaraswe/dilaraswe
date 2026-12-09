@@ -12,7 +12,9 @@
   <img src="techstack.png" width="65%" alt="Tech Stack">
 </p>
 <p align="left">
-  <img src="currently.png" width="70%" alt="Currently - My learning goals">
+  <img src="currently.png" width="70%" alt="Currently">
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="star.png" width="9%" align="bottom" alt="Pink star">
 </p>
 <p align="left">
   <img src="projects.png" width="30%" alt="Projects">
