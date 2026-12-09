@@ -5,11 +5,9 @@ I'm a second-year software engineering student who loves
 turning ideas into real projects. Currently learning,
 building and exploring the areas that excite me the most.
 
-## Tech Stack
-
-- C++
-- Git & GitHub
-- Visual Studio
+<p align="left">
+  <img src="techstack.png" width="65%" alt="Tech Stack">
+</p>
 
 ## Currently...
 
