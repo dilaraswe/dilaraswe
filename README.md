@@ -16,3 +16,12 @@
 <p align="left">
   <img src="projects.png" width="30%" alt="Projects">
 </p>
+<p align="left">
+  <a href="https://github.com/dilaraswe/cpp-snake-game">
+    <img src="snake-card.png" width="47%" alt="Snake Game">
+  </a>
+  &nbsp;
+  <a href="https://github.com/dilaraswe/cpp-airline-reservation-system">
+    <img src="airline-card.png" width="47%" alt="Airline Reservation System">
+  </a>
+</p>
